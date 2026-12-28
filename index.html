@@ -122,12 +122,12 @@
 
           <h3>Notification Information</h3>
           <p>Notification information is temporarily maintained in application memory (RAM).</p>
-          <p>The notification system supports a maximum of 24 active notification entries. Notification identifiers and deduplication information may be retained in memory for up to 30 seconds, with a maximum of 256 retained identifiers.</p>
+          <p>The notification queue supports up to 8 pending notifications and 1 active notification, with up to 24 cached notification icons. Notification identifiers and deduplication information may be retained in memory for up to 30 seconds, with a maximum of 256 retained identifiers.</p>
           <p>Clearing notifications removes the active and queued notification entries and their associated icons. Temporary deduplication information may remain until its retention period expires.</p>
 
           <h3>Media Artwork</h3>
           <p>Harry Island maintains a temporary media artwork cache to avoid repeatedly processing the same artwork.</p>
-          <p>The cache supports up to six album covers, with a maximum artwork dimension of 80 pixels and a total cache limit of 4 MB.</p>
+          <p>The cache supports up to six album covers, decoded to 80 pixels in height, with a per-cover artwork read limit of 4 MB.</p>
           <p>Artwork may remain cached while the corresponding media session is active or displayable, including when playback is paused. Cached artwork is pruned when replaced or when its associated session is closed. Disabling the relevant functionality or exiting the application clears the cache.</p>
 
           <h3>Application Settings</h3>
